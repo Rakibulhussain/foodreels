@@ -18,7 +18,7 @@ function AppRoutes() {
     <div>
       <Router>
         <Routes>
-          <Route path='' element={ <UserLogin />}/>
+          <Route path='/' element={ <UserLogin />}/>
           <Route path='/user/register' element={ <UserRegister />}/>
           <Route path='/foodPatner/login' element={ <FoodPatnerLogin />}/>
           <Route path='/foodPatner/register' element={ <FoodPatnerRegister />}/>
