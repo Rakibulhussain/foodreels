@@ -39,5 +39,7 @@ export default function FoodPatnerLogin() {
       <button type="submit">Login</button>
       <Link className="link" to="/foodPatner/register">Don't have an account? Register</Link>
     </form>
+
+    
   );
 }
