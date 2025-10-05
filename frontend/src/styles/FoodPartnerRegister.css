@@ -1,0 +1,5 @@
+@import './variables.css';
+@import './shared.css';
+
+/* ensure .form-container and partner classes are styled */
+.form-container h2{ margin:0 0 6px 0; font-size:1.125rem; font-weight:600; }

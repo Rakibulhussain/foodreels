@@ -1,0 +1,70 @@
+@import './variables.css';
+
+*{box-sizing:border-box}
+html,body,#root{height:100%}
+body{
+  margin:0;
+  font-family:var(--font-sans);
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:28px;
+}
+
+/* shared auth layout for all pages */
+.user-register-container,
+.user-login-container,
+.partner-register-container,
+.partner-login-container,
+.form-container,
+.foodPatner-register-container,
+.foodPatner-login-container {
+  width:100%;
+  max-width:420px;
+  background:var(--card);
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  padding:28px;
+  display:flex;
+  flex-direction:column;
+  gap:12px;
+  transition:box-shadow var(--transition), transform var(--transition);
+}
+
+.auth-headline { margin:0 0 6px 0; font-size:1.125rem; font-weight:600; }
+
+label{ font-size:0.8rem; color:var(--muted); margin-top:6px; }
+
+input{
+  width:100%;
+  padding:10px 12px;
+  border-radius:8px;
+  border:1px solid var(--input-border);
+  background:var(--input-bg);
+  color:var(--text);
+  outline:none;
+  transition:border-color var(--transition), box-shadow var(--transition);
+}
+input:focus{
+  border-color:var(--accent);
+  box-shadow:0 6px 18px rgba(14,165,164,0.08);
+}
+
+button{
+  margin-top:8px;
+  padding:10px 12px;
+  background:linear-gradient(180deg,var(--accent), color-mix(in srgb, var(--accent) 90%, black 10%));
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+  transition:transform var(--transition);
+}
+button:active{ transform:translateY(1px) }
+
+.link{ display:inline-block; text-decoration:none; color:var(--accent); font-size:0.9rem; margin-top:6px; }

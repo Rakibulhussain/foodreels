@@ -1,0 +1,237 @@
+.create-food-page {
+  min-height: 100vh;
+  background: linear-gradient(100deg, #31305a 60%, #155435 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 36px 6px;
+}
+
+.create-food-card {
+  max-width: 410px;
+  width: 100%;
+  background: #24263b;
+  border-radius: 18px;
+  box-shadow: 0 8px 34px -6px #0127;
+  padding: 28px 18px 24px 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.create-food-header {
+  text-align: center;
+  margin-bottom: 13px;
+}
+.create-food-title {
+  color: #f0fff0;
+  letter-spacing: 0.02em;
+  font-weight: 700;
+  margin-bottom: 1px;
+  font-size: 1.23em;
+}
+.create-food-subtitle {
+  color: #b7dfdb;
+  font-size: 0.97em;
+}
+
+.create-food-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.field-group {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.field-group label {
+  color: #c7f0e6;
+  font-size: 1.08em;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+}
+
+.file-input-hidden {
+  display: none;
+}
+.file-dropzone {
+  outline: none;
+  border: 2.5px dashed #21cc80;
+  border-radius: 11px;
+  background: #232139;
+  min-height: 65px;
+  margin: 2px 0 4px 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border 0.16s;
+}
+.file-dropzone:focus, .file-dropzone:active {
+  border-color: #4ffcb8;
+  box-shadow: 0 0 8px #7affcf28;
+}
+.file-dropzone-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.file-dropzone-text {
+  color: #f6f6fc;
+  font-size: 1.05em;
+}
+.file-hint {
+  color: #67ffb8;
+  opacity: 0.83;
+  font-size: 0.92em;
+  margin: 2px 0 0 0;
+}
+.file-icon {
+  color: #20c889;
+  margin-bottom: 2px;
+}
+.error-text {
+  color: #ef4967;
+  font-size: 1em;
+  font-weight: 500;
+}
+
+/* Chip for file */
+.file-chip {
+  display: flex;
+  align-items: center;
+  background: #233c52;
+  color: #fff;
+  border-radius: 13px;
+  padding: 4px 12px;
+  margin: 10px 0 5px 0;
+  font-size: 0.97em;
+  gap: 6px;
+  box-shadow: 0 2px 6px #0015;
+}
+.file-chip svg {
+  color: #5bffe2;
+  margin-right: 3px;
+}
+.file-chip-name {
+  font-weight: 600;
+}
+.file-chip-size {
+  color: #b8ffe7;
+  font-size: 0.93em;
+  margin: 0 3px;
+}
+.file-chip-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 6px;
+}
+.btn-ghost {
+  background: none;
+  color: #31ff98;
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  padding: 2px 7px;
+  border-radius: 5px;
+  font-size: 0.96em;
+  transition: background 0.13s, color 0.13s;
+}
+.btn-ghost:hover,
+.btn-ghost:focus {
+  background: #25da7f2a;
+}
+.btn-ghost.danger {
+  color: #fa345f;
+}
+.btn-ghost.danger:hover {
+  background: #521c22;
+}
+
+/* Video preview polished */
+.video-preview {
+  width: 100%;
+  margin: 7px 0 0 0;
+  display: flex;
+  justify-content: center;
+}
+.video-preview-el {
+  border-radius: 9px;
+  border: 2px solid #314d55;
+  background: #192d28;
+  width: 100%;
+  max-width: 310px;
+  max-height: 220px;
+  box-shadow: 0 2px 12px #1a3c8a22;
+}
+
+/* Fields */
+.create-food-form input[type="text"], .create-food-form textarea {
+  border: 1.5px solid #2e4d4d;
+  background: #23223b;
+  color: #fff;
+  padding: 10px 10px;
+  border-radius: 7px;
+  font-size: 1.08em;
+  transition: border 0.15s, box-shadow 0.13s;
+}
+.create-food-form input[type="text"]:focus,
+.create-food-form textarea:focus {
+  border-color: #20e495;
+  box-shadow: 0 0 0 2px #75ffc726;
+  outline: none;
+}
+.create-food-form textarea {
+  resize: vertical;
+  min-height: 54px;
+  max-height: 170px;
+}
+
+/* Button */
+.form-actions {
+  margin-top: 12px;
+  display: flex;
+  justify-content: flex-end;
+}
+.btn-primary {
+  background: linear-gradient(90deg,#24fb97 65%, #19e6b4 100%);
+  color: #233433;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.11em;
+  padding: 13px 0;
+  font-weight: 700;
+  min-width: 130px;
+  cursor: pointer;
+  box-shadow: 0 2px 13px #1f573b12;
+  transition: background 0.16s, color 0.16s, transform 0.12s;
+}
+.btn-primary:disabled {
+  background: #537b6c;
+  color: #a5cfb7;
+  cursor: not-allowed;
+}
+.btn-primary:hover:not(:disabled),
+.btn-primary:focus:not(:disabled) {
+  background: #02fc8e;
+  color: #263a2b;
+  transform: scale(1.022);
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .create-food-card {
+    max-width: 99vw;
+    padding: 7vw 5vw 7vw 5vw;
+    border-radius: 13px;
+  }
+  .form-actions {
+    justify-content: center;
+  }
+  .video-preview-el {
+    max-width: 96vw;
+  }
+}

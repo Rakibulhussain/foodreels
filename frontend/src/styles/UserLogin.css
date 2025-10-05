@@ -1,0 +1,8 @@
+@import './variables.css';
+@import './shared.css';
+
+/* page-specific tweaks (if needed) */
+.user-login-container h2{ margin:0 0 6px 0; font-size:1.125rem; font-weight:600; }
+
+/* optional: extra tweaks for user login page */
+.form-container { gap:10px; }

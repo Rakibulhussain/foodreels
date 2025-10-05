@@ -1,0 +1,5 @@
+@import './variables.css';
+@import './shared.css';
+
+/* keeps compatibility with existing .user-register-container selector */
+.user-register-container h2{ margin:0 0 6px 0; font-size:1.125rem; font-weight:600; }
