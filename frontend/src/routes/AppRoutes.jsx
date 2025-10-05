@@ -16,13 +16,13 @@ function AppRoutes() {
     <div>
       <Router>
         <Routes>
-          <Route path='/user/login' element={ <UserLogin />}/>
+          <Route path='' element={ <UserLogin />}/>
           <Route path='/user/register' element={ <UserRegister />}/>
           <Route path='/foodPatner/login' element={ <FoodPatnerLogin />}/>
           <Route path='/foodPatner/register' element={ <FoodPatnerRegister />}/>
 
 
-        <Route path='/' element={ <Home />}/>
+        <Route path='/home' element={ <Home />}/>
         <Route path='/createFood' element={<CreateFood />}/>
         <Route path='/foodPatner/:id' element={<Profile />}/>
           <Route path='/profile' element={<Profile />}/>

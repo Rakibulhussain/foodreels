@@ -20,7 +20,7 @@ export default function UserLogin() {
       password
     }, { withCredentials: true });
     console.log('Response data:', response.data); // Add this line
-    navigate("/");
+    navigate("/home");
   } catch (error) {
     console.error('Login error:', error); // Add this line
   }

@@ -24,7 +24,7 @@ export default function UserRegister() {
     } catch (error) {
       console.error(error);
     }
-    navigate('/');
+    navigate('/home');
   };
 
   return (
@@ -42,7 +42,7 @@ export default function UserRegister() {
       <label htmlFor="user-password">Password</label>
       <input id="user-password" type="password" autoComplete="new-password" required />
       <button type="submit">Register</button>
-      <Link className="link" to="/user/login">
+      <Link className="link" to="/">
         Already a user? Sign In
       </Link>
     </form>

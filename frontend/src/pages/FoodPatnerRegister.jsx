@@ -36,7 +36,7 @@ export default function FoodPatnerRegister() {
   return (
     <form className="form-container" onSubmit={handleSubmit}>
       <h2>   
-              <Link className="link" to="/user/login"> Sign In As a User</Link>
+              <Link className="link" to="/"> Sign In As a User</Link>
 
       </h2>
 
