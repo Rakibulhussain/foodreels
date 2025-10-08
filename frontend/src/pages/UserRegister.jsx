@@ -1,5 +1,5 @@
 import React from 'react';
-import '../styles/userRegister.css';
+import '../styles/UserRegister.css';
 import axios from 'axios';
 import { Link, useNavigate } from 'react-router-dom';
 
