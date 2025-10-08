@@ -14,10 +14,7 @@ const Profile = () => {
   useEffect(() => {
     const fetchProfile = async () => {
       try {
-        const response = await axios.get(
-          `http://localhost:3000/api/food/foodPatner/${id}`,
-          { withCredentials: true }
-        );
+        const response = await axios.get(`/api/food/foodPatner/${id}`);
         setProfile(response.data.foodPatner);
         const safeVideos = (response.data.foodPatner.foodItems || []).map((item) => ({
           ...item,

@@ -8,21 +8,17 @@ import { useNavigate,Link } from 'react-router-dom';
 export default function UserLogin() {
   const navigate = useNavigate();
 
- const handleSubmit = async (e) => {
-  e.preventDefault();
-  const email = e.target['user-email'].value;
-  const password = e.target['user-password'].value;
-  console.log('Submitting login:', email, password); // Add this line
-
+ async function handleSubmit(e) {
+  e.preventDefault()
   try {
-    const response = await axios.post("http://localhost:3000/api/auth/user/login", {
-      email,
-      password
-    }, { withCredentials: true });
-    console.log('Response data:', response.data); // Add this line
-    navigate("/home");
-  } catch (error) {
-    console.error('Login error:', error); // Add this line
+    // BEFORE: axios.post('http://localhost:3000/api/auth/login', { email, password }, { withCredentials: true })
+    // AFTER: use relative path; baseURL is set in main.jsx
+    const res = await axios.post('/api/auth/login', { email, password })
+    if (res.status === 200) {
+      navigate('/', { replace: true })
+    }
+  } catch (err) {
+    console.error('Login error', err)
   }
 };
 

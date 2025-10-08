@@ -21,7 +21,7 @@ export default function Home() {
   // Fetch all videos
   useEffect(() => {
     axios
-      .get('http://localhost:3000/api/food', { withCredentials: true })
+      .get('/api/food')
       .then((res) => {
         const safeVideos = (res.data.foodItem || []).map((item) => ({
           ...item,
@@ -89,9 +89,8 @@ export default function Home() {
     if (!item?._id) return;
     try {
       const res = await axios.post(
-        'http://localhost:3000/api/food/like',
-        { foodId: item._id },
-        { withCredentials: true }
+        '/api/food/like',
+        { foodId: item._id }
       );
       const likeCount = Number.isFinite(res.data.likeCount)
         ? res.data.likeCount
@@ -110,9 +109,8 @@ export default function Home() {
     if (!item?._id) return;
     try {
       const res = await axios.post(
-        'http://localhost:3000/api/food/save',
-        { foodId: item._id },
-        { withCredentials: true }
+        '/api/food/save',
+        { foodId: item._id }
       );
       const bookmarkCount = Number.isFinite(res.data.bookmarkCount)
         ? res.data.bookmarkCount
