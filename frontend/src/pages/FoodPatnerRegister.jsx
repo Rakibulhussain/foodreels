@@ -1,5 +1,5 @@
 import React from 'react';
-import '../styles/foodPartnerRegister.css';
+import '../styles/foodPatnerRegister.css';
 
 import axios from 'axios';
 import { useNavigate,Link } from 'react-router-dom';
